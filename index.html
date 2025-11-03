@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PS Rental - Sewa Harian</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <h2 class="sidebar-title">PS Rental</h2>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="#"><i class="fas fa-home"></i><span>Home</span></a></li>
+            <li><a href="#"><i class="fas fa-users"></i><span>Daftar Membership</span></a></li>
+            <li><a href="#" class="active"><i class="fas fa-clock"></i><span>Sewa Harian</span></a></li>
+            <li><a href="#"><i class="fas fa-gamepad"></i><span>Database Game</span></a></li>
+            <li><a href="#"><i class="fas fa-store"></i><span>Katalog Toko</span></a></li>
+            <li><a href="#"><i class="fas fa-shopping-cart"></i><span>Keranjang</span></a></li>
+            <li><a href="#"><i class="fas fa-plus-circle"></i><span>Admin: Install Game</span></a></li>
+            <li><a href="#"><i class="fas fa-receipt"></i><span>Admin: Pesanan</span></a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Top Header -->
+        <div class="top-header">
+            <h1 class="page-title">PS Rental & Store</h1>
+            <div class="cart-badge">
+                <i class="fas fa-shopping-cart"></i>
+                <span>Cart</span>
+            </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-section">
+            <h2 class="form-title">Sewa Harian</h2>
+
+            <div class="form-card">
+                <form id="rentalForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" class="form-control" value="2" readonly>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control">
+                                <option value="">-</option>
+                                <option value="1">PS 1</option>
+                                <option value="2" selected>PS 2</option>
+                                <option value="3">PS 3</option>
+                                <option value="4">PS 4</option>
+                                <option value="5">PS 5</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <select class="form-control">
+                                <option value="">-</option>
+                                <option value="1h">1 Jam</option>
+                                <option value="2h">2 Jam</option>
+                                <option value="3h">3 Jam</option>
+                                <option value="4h">4 Jam</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Kelengkapan -->
+                    <div class="checkbox-group">
+                        <div class="checkbox-title">Kelengkapan</div>
+                        <div class="checkbox-items">
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="stik">
+                                <label for="stik">Stik Tambahan</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="headset">
+                                <label for="headset">Headset</label>
+                            </div>
+                            <div class="checkbox-item">
+                                <input type="checkbox" id="psplus">
+                                <label for="psplus">PS Plus (Dummy)</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notes -->
+                    <div class="form-row full">
+                        <div class="form-group">
+                            <textarea class="form-textarea" placeholder="Contoh: Denda telat, jaminan, dll (dummy)"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Agreement -->
+                    <div class="agreement-box">
+                        <label>
+                            <input type="checkbox" id="agreement">
+                            <span>Saya setuju dengan aturan sewa</span>
+                        </label>
+                    </div>
+
+                    <!-- Total -->
+                    <div class="total-section">
+                        <div class="total-label">Total Harga (Dummy):</div>
+                        <div class="total-value">Rp 0</div>
+                    </div>
+
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button type="submit" class="btn btn-primary">Pesan</button>
+                        <button type="reset" class="btn btn-secondary">Reset</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+                            <td>TRX002</td>
+                            <td>2024-01-02</td>
+                            <td>Jane Smith</td>
+                            <td>5</td>
+                            <td>Rp 250.000</td>
+                            <td>Non Tunai</td>
+                            <td><span class="status-badge status-belum">Belum Lunas</span></td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn-action btn-edit" onclick="editTransaction(2)">
+                                        <i class="fas fa-edit"></i>
+                                    </button>
+                                    <button class="btn-action btn-print-row" onclick="printTransaction(2)">
+                                        <i class="fas fa-print"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-footer">
+                    <div class="pagination-info">Menampilkan 1-2 dari 2 hasil</div>
+                    <div class="pagination">
+                        <button class="page-btn">«</button>
+                        <button class="page-btn active">1</button>
+                        <button class="page-btn">2</button>
+                        <button class="page-btn">3</button>
+                        <button class="page-btn">»</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                © Copyright pioneersolve 2025
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
