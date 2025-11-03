@@ -1,0 +1,31 @@
+<mat-card>
+  <h2>Checkout</h2>
+
+  <div *ngIf="items.length === 0">Keranjang kosong.</div>
+  <div *ngIf="items.length > 0">
+    <div class="row" *ngFor="let it of items">
+      <div class="name">{{ it.name }}</div>
+      <div class="qty">x{{ it.qty }}</div>
+      <div class="price">Rp {{ (it.price * it.qty) | number:'1.0-0':'id' }}</div>
+    </div>
+    <div class="total">Total: <strong>Rp {{ total | number:'1.0-0':'id' }}</strong></div>
+
+    <form [formGroup]="form" (ngSubmit)="placeOrder()" class="form-grid">
+      <mat-form-field appearance="outline">
+        <mat-label>Nama Lengkap</mat-label>
+        <input matInput formControlName="fullName" required />
+      </mat-form-field>
+      <mat-form-field appearance="outline">
+        <mat-label>No. HP / WhatsApp</mat-label>
+        <input matInput formControlName="phone" required />
+      </mat-form-field>
+      <mat-form-field appearance="outline" class="full">
+        <mat-label>Alamat</mat-label>
+        <textarea matInput formControlName="address" rows="2"></textarea>
+      </mat-form-field>
+      <div class="actions">
+        <button mat-raised-button color="primary" type="submit">Buat Pesanan</button>
+      </div>
+    </form>
+  </div>
+</mat-card>

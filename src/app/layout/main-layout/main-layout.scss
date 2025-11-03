@@ -1,0 +1,29 @@
+.app-container {
+  height: 100vh;
+}
+
+.app-sidenav {
+  width: 260px;
+  padding: 8px 0;
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 12px 16px;
+}
+
+.app-toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.app-content {
+  padding: 16px;
+}
+

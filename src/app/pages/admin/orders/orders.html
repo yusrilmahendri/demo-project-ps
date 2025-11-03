@@ -1,0 +1,20 @@
+<mat-card>
+  <h2>Admin: Pesanan Toko</h2>
+  <div *ngIf="orders.length === 0">Belum ada pesanan.</div>
+  <div *ngFor="let o of orders" class="order">
+    <div class="meta">
+      <div>ID: {{ o.id }}</div>
+      <div>Waktu: {{ o.createdAt | date:'medium' }}</div>
+      <div>Pelanggan: {{ o.customer.fullName }} ({{ o.customer.phone }})</div>
+      <div>Total: <strong>Rp {{ o.total | number:'1.0-0':'id' }}</strong></div>
+    </div>
+    <ul>
+      <li *ngFor="let it of o.items">{{ it.name }} x{{ it.qty }} - Rp {{ (it.price * it.qty) | number:'1.0-0':'id' }}</li>
+    </ul>
+  </div>
+  <div class="actions">
+    <button mat-button color="warn" (click)="clearAll()" [disabled]="orders.length===0">Kosongkan Pesanan</button>
+  </div>
+</mat-card>
+
+
